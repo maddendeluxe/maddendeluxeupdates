@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "createdUtc": "2026-11-18T04:02:36.257528Z",
+  "compressionProfile": "Madden 09/12 (PowerShell exact)",
+  "patchFileName": "M09Deluxe-v0_1tov0_6_1_beta.xdelta",
+  "patchSize": 40585245,
+  "patchSha256": "00CF569CD5F3EF5C2C5AFF8A39F3F3419068223686DA21661D441DCBA7F8D74E",
+  "sourceFileName": "Madden 09 Deluxe v1.iso",
+  "sourceSize": 1815150592,
+  "sourceSha256": "42656A4455B1C2BA3536E88C12B9FF491F6D65D5FFB57A895F0B632A9AA44589",
+  "targetFileName": "Madden 09 Deluxe V0.6.1.iso",
+  "targetSize": 1880883200,
+  "targetSha256": "A87C311832BF88D8695DD49329EB97521EE5BD19E0BEAC685C9C57FDC8885468",
+  "encoder": "xdelta3 -e -f -9 -S lzma -B 4294967296 -W 16777216"
+}

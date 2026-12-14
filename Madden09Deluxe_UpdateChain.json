@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "productName": "Madden 09 Deluxe",
-  "latestVersion": "0.6.1",
-  "outputFileName": "Madden 09 Deluxe V0.6.1.iso",
+  "latestVersion": "0.7",
+  "outputFileName": "Madden 09 Deluxe V0.7.iso",
   "repository": "maddendeluxe/maddendeluxeupdates",
   "versions": [
     {
@@ -70,16 +70,22 @@
       "fileSize": 1880883200,
       "crc": "3293EB6A",
       "sha256": "A87C311832BF88D8695DD49329EB97521EE5BD19E0BEAC685C9C57FDC8885468"
+    },
+    {
+      "version": "0.7",
+      "displayName": "Madden 09 Deluxe V0.7",
+      "fileSize": 1886126080,
+      "sha256": "0675457E53623784ECC70A185EF819DFDB554D2557AF91D06BA556D84FC56ADC"
     }
   ],
   "updates": [
     {
       "fromVersion": "original",
-      "toVersion": "0.6.1",
-      "patchFileName": "M09Deluxe-v0_6_1_beta.xdelta",
-      "patchSize": 349579596,
-      "patchSha256": "E9A69A2AEE14A0782CF912444F5B1552B57E1F47ECD1A7FED4BDCC0367EB3208",
-      "downloadUrl": "https://github.com/maddendeluxe/madden09deluxe/releases/download/v0.6.1-beta/M09Deluxe-v0_6_1_beta.xdelta"
+      "toVersion": "0.7",
+      "patchFileName": "M09Deluxe-v0_7_beta.xdelta",
+      "patchSize": 354363070,
+      "patchSha256": "292D9FF7FAA82F22F4CBF838C475AD71DB531126F7C42274B10E043772FB56AA",
+      "downloadUrl": "https://github.com/maddendeluxe/madden09deluxe/releases/download/v0.7-beta/M09Deluxe-v0_7_beta.xdelta"
     },
     {
       "fromVersion": "0.1",
