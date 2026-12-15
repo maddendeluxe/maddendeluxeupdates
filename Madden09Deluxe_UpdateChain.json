@@ -150,6 +150,14 @@
       "patchSize": 9326012,
       "patchSha256": "54CC9A423ECD462A10D855C4C02C76701C3374E186A19CF3968845F3CC8A27F4",
       "downloadUrl": "https://github.com/maddendeluxe/maddendeluxeupdates/raw/refs/heads/main/09%20Patches/M09Deluxe-v0_6tov0_7_beta.xdelta"
+    },
+    {
+      "fromVersion": "0.4",
+      "toVersion": "0.7",
+      "patchFileName": "M09Deluxe-v0_4tov0_7_beta.xdelta",
+      "patchSize": 35187238,
+      "patchSha256": "472DFD648EC73054254132E221316FD4928181A1AA6F2E7B789A9F9063CF1140",
+      "downloadUrl": "https://github.com/maddendeluxe/maddendeluxeupdates/raw/refs/heads/main/09%20Patches/M09Deluxe-v0_4tov0_7_beta.xdelta"
     }
   ]
 }
