@@ -75,7 +75,8 @@
       "version": "0.7",
       "displayName": "Madden 09 Deluxe V0.7",
       "fileSize": 1886126080,
-      "sha256": "0675457E53623784ECC70A185EF819DFDB554D2557AF91D06BA556D84FC56ADC"
+      "sha256": "0675457E53623784ECC70A185EF819DFDB554D2557AF91D06BA556D84FC56ADC",
+      "minTextures": "d30a1d5"
     }
   ],
   "updates": [
